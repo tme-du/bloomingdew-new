@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 101,
+    "name": "Zaria Bubu \u2014 Black",
+    "slug": "zaria-bubu-black",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-black",
+        "name": "Black",
+        "hex_code": "#1A1A1A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-black-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Black",
+        "position": 0,
+        "colour_id": "zaria-black"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-black-02-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Black",
+        "position": 1,
+        "colour_id": "zaria-black"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 0,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 102,
+    "name": "Zaria Bubu \u2014 Burgundy",
+    "slug": "zaria-bubu-burgundy",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-burgundy",
+        "name": "Burgundy",
+        "hex_code": "#6D1F2B",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-burgundy-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Burgundy",
+        "position": 0,
+        "colour_id": "zaria-burgundy"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-burgundy-02-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Burgundy",
+        "position": 1,
+        "colour_id": "zaria-burgundy"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 1,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 103,
+    "name": "Zaria Bubu \u2014 Charcoal",
+    "slug": "zaria-bubu-charcoal",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-charcoal",
+        "name": "Charcoal",
+        "hex_code": "#3A3F48",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-charcoal-01-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Charcoal",
+        "position": 0,
+        "colour_id": "zaria-charcoal"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-charcoal-02-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Charcoal",
+        "position": 1,
+        "colour_id": "zaria-charcoal"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-charcoal-03-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Charcoal",
+        "position": 2,
+        "colour_id": "zaria-charcoal"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 2,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 104,
+    "name": "Zaria Bubu \u2014 Copper",
+    "slug": "zaria-bubu-copper",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-copper",
+        "name": "Copper",
+        "hex_code": "#B56A3C",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-copper-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Copper",
+        "position": 0,
+        "colour_id": "zaria-copper"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-copper-02-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Copper",
+        "position": 1,
+        "colour_id": "zaria-copper"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 3,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 105,
+    "name": "Zaria Bubu \u2014 Floral Print",
+    "slug": "zaria-bubu-floral-print",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-floral-print",
+        "name": "Floral Print",
+        "hex_code": "#C4A8B8",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-floral-print-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Floral Print",
+        "position": 0,
+        "colour_id": "zaria-floral-print"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 4,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 106,
+    "name": "Zaria Bubu \u2014 Gold",
+    "slug": "zaria-bubu-gold",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-gold",
+        "name": "Gold",
+        "hex_code": "#C4A15A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-gold-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Gold",
+        "position": 0,
+        "colour_id": "zaria-gold"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-gold-02-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Gold",
+        "position": 1,
+        "colour_id": "zaria-gold"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-gold-03-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Gold",
+        "position": 2,
+        "colour_id": "zaria-gold"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-gold-04-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Gold",
+        "position": 3,
+        "colour_id": "zaria-gold"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-gold-05-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Gold",
+        "position": 4,
+        "colour_id": "zaria-gold"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-gold-06-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Gold",
+        "position": 5,
+        "colour_id": "zaria-gold"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 5,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 107,
+    "name": "Zaria Bubu \u2014 Green Gold Print",
+    "slug": "zaria-bubu-green-gold-print",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-green-gold-print",
+        "name": "Green Gold Print",
+        "hex_code": "#2F6B3A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-green-gold-print-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Green Gold Print",
+        "position": 0,
+        "colour_id": "zaria-green-gold-print"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 6,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 108,
+    "name": "Zaria Bubu \u2014 Magenta",
+    "slug": "zaria-bubu-magenta",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-magenta",
+        "name": "Magenta",
+        "hex_code": "#9B2D6A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-magenta-01-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Magenta",
+        "position": 0,
+        "colour_id": "zaria-magenta"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 7,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 109,
+    "name": "Zaria Bubu \u2014 Navy",
+    "slug": "zaria-bubu-navy",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-navy",
+        "name": "Navy",
+        "hex_code": "#1C2D4F",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-navy-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Navy",
+        "position": 0,
+        "colour_id": "zaria-navy"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-navy-02-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Navy",
+        "position": 1,
+        "colour_id": "zaria-navy"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-navy-03-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Navy",
+        "position": 2,
+        "colour_id": "zaria-navy"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 8,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 110,
+    "name": "Zaria Bubu \u2014 Purple",
+    "slug": "zaria-bubu-purple",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-purple",
+        "name": "Purple",
+        "hex_code": "#5C2D73",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-purple-01-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Purple",
+        "position": 0,
+        "colour_id": "zaria-purple"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-purple-02-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Purple",
+        "position": 1,
+        "colour_id": "zaria-purple"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-purple-03-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Purple",
+        "position": 2,
+        "colour_id": "zaria-purple"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-purple-04-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Purple",
+        "position": 3,
+        "colour_id": "zaria-purple"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-purple-05-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Purple",
+        "position": 4,
+        "colour_id": "zaria-purple"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 9,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 111,
+    "name": "Zaria Bubu \u2014 Red",
+    "slug": "zaria-bubu-red",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-red",
+        "name": "Red",
+        "hex_code": "#831100",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-red-03-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Red",
+        "position": 0,
+        "colour_id": "zaria-red"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-red-04-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Red",
+        "position": 1,
+        "colour_id": "zaria-red"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-red-05-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Red",
+        "position": 2,
+        "colour_id": "zaria-red"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-red-06-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Red",
+        "position": 3,
+        "colour_id": "zaria-red"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 10,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 112,
+    "name": "Zaria Bubu \u2014 Royal Blue",
+    "slug": "zaria-bubu-royal-blue",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-royal-blue",
+        "name": "Royal Blue",
+        "hex_code": "#1D3F9A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-royal-blue-01-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Royal Blue",
+        "position": 0,
+        "colour_id": "zaria-royal-blue"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-royal-blue-02-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Royal Blue",
+        "position": 1,
+        "colour_id": "zaria-royal-blue"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 11,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 113,
+    "name": "Zaria Bubu \u2014 Teal",
+    "slug": "zaria-bubu-teal",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-teal",
+        "name": "Teal",
+        "hex_code": "#0F5F5A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-teal-01-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Teal",
+        "position": 0,
+        "colour_id": "zaria-teal"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-teal-02-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Teal",
+        "position": 1,
+        "colour_id": "zaria-teal"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-teal-03-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Teal",
+        "position": 2,
+        "colour_id": "zaria-teal"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-teal-04-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Teal",
+        "position": 3,
+        "colour_id": "zaria-teal"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-teal-05-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Teal",
+        "position": 4,
+        "colour_id": "zaria-teal"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-teal-06-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Teal",
+        "position": 5,
+        "colour_id": "zaria-teal"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 12,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 114,
+    "name": "Zaria Bubu \u2014 Turquoise",
+    "slug": "zaria-bubu-turquoise",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-turquoise",
+        "name": "Turquoise",
+        "hex_code": "#1AA3A8",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-turquoise-01-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Turquoise",
+        "position": 0,
+        "colour_id": "zaria-turquoise"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-turquoise-02-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 Turquoise",
+        "position": 1,
+        "colour_id": "zaria-turquoise"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-turquoise-03-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Turquoise",
+        "position": 2,
+        "colour_id": "zaria-turquoise"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-turquoise-04-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 Turquoise",
+        "position": 3,
+        "colour_id": "zaria-turquoise"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 13,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 115,
+    "name": "Zaria Bubu \u2014 White",
+    "slug": "zaria-bubu-white",
+    "description": "The Zaria Bubu is designed to command attention with elegance. Its signature beaded neckline and flowing silhouette feel bold without trying, luxurious without saying a word, and made for women who love to own every room they walk into.",
+    "price": 119,
+    "discount": 0,
+    "category": "Zaria Bubu",
+    "category_slug": "zaria-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Metallic Brocade",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "zaria-white",
+        "name": "White",
+        "hex_code": "#F3EFE8",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/zaria/zaria-bubu-white-01-short-bob.jpg",
+        "alt_text": "Zaria Bubu \u2014 White",
+        "position": 0,
+        "colour_id": "zaria-white"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-white-02-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 White",
+        "position": 1,
+        "colour_id": "zaria-white"
+      },
+      {
+        "url": "/images/zaria/zaria-bubu-white-03-long-hair.jpg",
+        "alt_text": "Zaria Bubu \u2014 White",
+        "position": 2,
+        "colour_id": "zaria-white"
+      }
+    ],
+    "video_url": null,
+    "featured": true,
+    "featured_position": 14,
+    "created_at": "2026-12-24T18:32:00.000000+00:00"
+  },
+  {
+    "id": 201,
+    "name": "Sade Bubu \u2014 Emerald",
+    "slug": "sade-bubu-emerald",
+    "description": "The Sade Bubu is a handcrafted metallic-sheen liquid organza bubu with a beaded V-neckline. The fabric catches the light as it moves, and the generous silhouette keeps the piece easy, polished, and made for celebration.",
+    "price": 119,
+    "discount": 0,
+    "category": "Sade Bubu",
+    "category_slug": "sade-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Liquid organza",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "sade-emerald",
+        "name": "Emerald",
+        "hex_code": "#0B5C45",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/sade/sade-bubu-emerald-01-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Emerald",
+        "position": 0,
+        "colour_id": "sade-emerald"
+      },
+      {
+        "url": "/images/sade/sade-bubu-emerald-02-short-bob.jpg",
+        "alt_text": "Sade Bubu \u2014 Emerald",
+        "position": 1,
+        "colour_id": "sade-emerald"
+      },
+      {
+        "url": "/images/sade/sade-bubu-emerald-03-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Emerald",
+        "position": 2,
+        "colour_id": "sade-emerald"
+      },
+      {
+        "url": "/images/sade/sade-bubu-emerald-04-short-bob.jpg",
+        "alt_text": "Sade Bubu \u2014 Emerald",
+        "position": 3,
+        "colour_id": "sade-emerald"
+      },
+      {
+        "url": "/images/sade/sade-bubu-emerald-espresso-duo-01-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Emerald",
+        "position": 4,
+        "colour_id": "sade-emerald"
+      }
+    ],
+    "video_url": "/videos/sade/sade-bubu-emerald-long-hair.mp4",
+    "featured": true,
+    "featured_position": 15,
+    "created_at": "2026-12-24T19:24:00.000000+00:00"
+  },
+  {
+    "id": 202,
+    "name": "Sade Bubu \u2014 Olive Green",
+    "slug": "sade-bubu-olive-green",
+    "description": "The Sade Bubu is a handcrafted metallic-sheen liquid organza bubu with a beaded V-neckline. The fabric catches the light as it moves, and the generous silhouette keeps the piece easy, polished, and made for celebration.",
+    "price": 119,
+    "discount": 0,
+    "category": "Sade Bubu",
+    "category_slug": "sade-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Liquid organza",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "sade-olive-green",
+        "name": "Olive Green",
+        "hex_code": "#6B7A3A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/sade/sade-bubu-olive-green-01-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Olive Green",
+        "position": 0,
+        "colour_id": "sade-olive-green"
+      },
+      {
+        "url": "/images/sade/sade-bubu-olive-green-02-short-bob.jpg",
+        "alt_text": "Sade Bubu \u2014 Olive Green",
+        "position": 1,
+        "colour_id": "sade-olive-green"
+      },
+      {
+        "url": "/images/sade/sade-bubu-olive-green-03-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Olive Green",
+        "position": 2,
+        "colour_id": "sade-olive-green"
+      }
+    ],
+    "video_url": "/videos/sade/sade-bubu-olive-green-short-bob.mp4",
+    "featured": true,
+    "featured_position": 16,
+    "created_at": "2026-12-24T19:24:00.000000+00:00"
+  },
+  {
+    "id": 203,
+    "name": "Sade Bubu \u2014 Burgundy",
+    "slug": "sade-bubu-burgundy",
+    "description": "The Sade Bubu is a handcrafted metallic-sheen liquid organza bubu with a beaded V-neckline. The fabric catches the light as it moves, and the generous silhouette keeps the piece easy, polished, and made for celebration.",
+    "price": 119,
+    "discount": 0,
+    "category": "Sade Bubu",
+    "category_slug": "sade-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Liquid organza",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "sade-burgundy",
+        "name": "Burgundy",
+        "hex_code": "#6D1F2B",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/sade/sade-bubu-burgundy-01-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Burgundy",
+        "position": 0,
+        "colour_id": "sade-burgundy"
+      },
+      {
+        "url": "/images/sade/sade-bubu-burgundy-02-short-bob.jpg",
+        "alt_text": "Sade Bubu \u2014 Burgundy",
+        "position": 1,
+        "colour_id": "sade-burgundy"
+      },
+      {
+        "url": "/images/sade/sade-bubu-burgundy-03-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Burgundy",
+        "position": 2,
+        "colour_id": "sade-burgundy"
+      }
+    ],
+    "video_url": "/videos/sade/sade-bubu-burgundy-long-hair.mp4",
+    "featured": true,
+    "featured_position": 17,
+    "created_at": "2026-12-24T19:24:00.000000+00:00"
+  },
+  {
+    "id": 204,
+    "name": "Sade Bubu \u2014 Espresso",
+    "slug": "sade-bubu-espresso",
+    "description": "The Sade Bubu is a handcrafted metallic-sheen liquid organza bubu with a beaded V-neckline. The fabric catches the light as it moves, and the generous silhouette keeps the piece easy, polished, and made for celebration.",
+    "price": 119,
+    "discount": 0,
+    "category": "Sade Bubu",
+    "category_slug": "sade-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Liquid organza",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "sade-espresso",
+        "name": "Espresso",
+        "hex_code": "#3B2418",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/sade/sade-bubu-espresso-01-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Espresso",
+        "position": 0,
+        "colour_id": "sade-espresso"
+      },
+      {
+        "url": "/images/sade/sade-bubu-espresso-02-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Espresso",
+        "position": 1,
+        "colour_id": "sade-espresso"
+      },
+      {
+        "url": "/images/sade/sade-bubu-emerald-espresso-duo-01-long-hair.jpg",
+        "alt_text": "Sade Bubu \u2014 Espresso",
+        "position": 2,
+        "colour_id": "sade-espresso"
+      }
+    ],
+    "video_url": "/videos/sade/sade-bubu-espresso-long-hair.mp4",
+    "featured": true,
+    "featured_position": 18,
+    "created_at": "2026-12-24T19:24:00.000000+00:00"
+  },
+  {
+    "id": 205,
+    "name": "Sade Bubu \u2014 Royal Purple",
+    "slug": "sade-bubu-royal-purple",
+    "description": "The Sade Bubu is a handcrafted metallic-sheen liquid organza bubu with a beaded V-neckline. The fabric catches the light as it moves, and the generous silhouette keeps the piece easy, polished, and made for celebration.",
+    "price": 119,
+    "discount": 0,
+    "category": "Sade Bubu",
+    "category_slug": "sade-bubu",
+    "available": true,
+    "made_to_order": true,
+    "lead_time": "7\u201310 days",
+    "fabric": "Liquid organza",
+    "care_instructions": "Hand wash",
+    "sizes": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "has_colours": true,
+    "colours": [
+      {
+        "id": "sade-royal-purple",
+        "name": "Royal Purple",
+        "hex_code": "#4A1D7A",
+        "is_available": true,
+        "display_order": 0
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/sade/sade-bubu-royal-purple-01-short-bob.jpg",
+        "alt_text": "Sade Bubu \u2014 Royal Purple",
+        "position": 0,
+        "colour_id": "sade-royal-purple"
+      }
+    ],
+    "video_url": "/videos/sade/sade-bubu-royal-purple-short-bob.mp4",
+    "featured": true,
+    "featured_position": 19,
+    "created_at": "2026-12-24T19:24:00.000000+00:00"
+  }
+]
